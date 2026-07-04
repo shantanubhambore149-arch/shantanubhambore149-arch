@@ -16,7 +16,7 @@ Analyzed 1M+ row e-commerce dataset using Python and SQL window functions, built
 **[Mental Health in Tech Analysis](https://github.com/shantanubhambore149-arch/mental-health-tech-analysis)**
 Cleaned and analyzed the OSMI 2016 survey dataset using Python and SQL CTEs, published Tableau dashboard.
 
-**[IBM Telco Customer Churn Analysis](https://github.com/shantanubhambore149-arch/telco-customer-churn)**
+**[IBM Telco Customer Churn Analysis](https://github.com/shantanubhambore149-arch/Customer-churn-analysis)**
 Churn analysis on 7,032 customer records using Python and SQL RANK/NTILE functions, visualized in Tableau.
 
 ---
