@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Shantanu 👋
 
-<!--
-**shantanubhambore149-arch/shantanubhambore149-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year Computer Technology Engineering student | Incoming MSc Data Analytics @ Dublin City University (Sept 2026)
 
-Here are some ideas to get you started:
+📊 Data Analyst in the making — building end-to-end analytics projects using Python, SQL, and Tableau
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ **Tech Stack:** Python (Pandas) · SQL · Tableau · Excel · Power BI (in progress) · Git/GitHub
+
+---
+
+### 📌 Featured Projects
+
+**[Global E-Commerce Analytics](https://github.com/shantanubhambore149-arch/Global-Ecommerce-Analytics)**
+Analyzed 1M+ row e-commerce dataset using Python and SQL window functions, built two interactive Tableau dashboards.
+
+**[Mental Health in Tech Analysis](https://github.com/shantanubhambore149-arch/mental-health-tech-analysis)**
+Cleaned and analyzed the OSMI 2016 survey dataset using Python and SQL CTEs, published Tableau dashboard.
+
+**[IBM Telco Customer Churn Analysis](https://github.com/shantanubhambore149-arch/telco-customer-churn)**
+Churn analysis on 7,032 customer records using Python and SQL RANK/NTILE functions, visualized in Tableau.
+
+---
+
+### 🔗 Connect with me
+[LinkedIn](https://linkedin.com/in/shantanu-bhambore-bab5892a2) · [Tableau Public](#)
