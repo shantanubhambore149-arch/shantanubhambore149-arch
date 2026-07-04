@@ -22,4 +22,4 @@ Churn analysis on 7,032 customer records using Python and SQL RANK/NTILE functio
 ---
 
 ### 🔗 Connect with me
-[LinkedIn](https://linkedin.com/in/shantanu-bhambore-bab5892a2) · [Tableau Public](#)
+[LinkedIn](https://linkedin.com/in/shantanu-bhambore-bab5892a2) · [Tableau Public](https://public.tableau.com/app/profile/shantanu.bhambore/vizzes)
